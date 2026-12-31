@@ -19,9 +19,9 @@
     <span class="badge">Precios de lanzamiento</span>
     <h1>Tu negocio con una web que trae clientes, sin líos.</h1>
     <p>Hago webs para negocios locales (citas online, carta y reservas, presupuestos) y automatizaciones que te ahorran horas. Precio cerrado, maqueta gratis antes de pagar y pago seguro con tarjeta.</p>
-    <a class="btn" href="https://wa.me/34684151016?text=Hola%20Rodrigo%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20web" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
-    <a class="btn ghost" href="mailto:rodrigoguzmannietoperez@hotmail.com?subject=Quiero%20una%20web">Mándame un correo</a>
-  </div>
+    <a class="btn" href="#maqueta">Pide tu maqueta gratis</a>
+    <a class="btn ghost" href="https://wa.me/34684151016?text=Hola%20Rodrigo%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20web" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+      </div>
 
   <section id="precios">
     <h2>Precios</h2>
@@ -50,6 +50,27 @@
   <section>
     <h2>Sobre mí</h2>
     <p>Soy Rodrigo, estudiante de Ingeniería de Inteligencia Artificial en la Universidad Europea de Madrid. Vivo en Pelayos de la Presa y trabajo para negocios de toda la Comunidad de Madrid, en persona o a distancia. Un proyecto mío que puedes ver: <a href="https://rodrinieto-cell.github.io/" target="_blank" rel="noopener">Calculadoras Autónomo</a>, una web que publica sola las ayudas nuevas para autónomos.</p>
+  </section>
+
+  <section id="maqueta">
+    <h2>Pide tu maqueta gratis</h2>
+    <p>Dime cómo se llama tu negocio y te mando por correo una primera maqueta de tu web con el precio, normalmente en unos minutos. Sin compromiso.</p>
+    <form class="form card" action="https://formsubmit.co/rodrigoguzmannietoperez@hotmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Nueva solicitud de maqueta">
+      <input type="hidden" name="_template" value="box">
+      <input type="hidden" name="_next" value="https://rodrinieto-cell.github.io/servicios/gracias.html">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Nombre del negocio<input name="negocio" required></label>
+      <label>Pueblo o ciudad<input name="pueblo" required placeholder="Ej.: Navalcarnero"></label>
+      <label>Tipo de negocio<input name="tipo" placeholder="Ej.: peluquería, fontanero, bar"></label>
+      <label>Correo<input type="email" name="email" required autocomplete="email"></label>
+      <label>Teléfono (opcional)<input type="tel" name="telefono" autocomplete="tel"></label>
+      <label class="full">¿Qué te gustaría? (opcional)<textarea name="mensaje" rows="3" placeholder="Ej.: que mis clientes puedan pedir cita online"></textarea></label>
+      <label class="full check"><input type="checkbox" required> He leído la <a href="privacidad.html">política de privacidad</a> y acepto que use estos datos para prepararte la maqueta y contestarte.</label>
+      <button class="btn full" type="submit">Quiero mi maqueta</button>
+      <p class="full small">La maqueta y la primera respuesta las prepara mi asistente automático; yo reviso cada conversación.</p>
+    </form>
   </section>
 
   <section id="contacto">
