@@ -33,7 +33,13 @@
       <div class="card"><h3>Web corporativa o sanitaria</h3><div class="price">desde 525 €</div><ul><li>Clínicas, despachos, academias</li><li>Varias páginas y captación de contactos</li><li>Textos legales incluidos</li></ul></div>
       <div class="card"><h3>Automatizaciones y bots</h3><div class="price">desde 100 €</div><ul><li>Avisos y respuestas por Telegram o correo</li><li>Hojas de cálculo que se rellenan solas</li><li>Pequeños programas a medida</li></ul></div>
     </div>
-    <p class="note" style="margin-top:14px">Los precios incluyen la web publicada y 2 rondas de cambios. El dominio propio (tunegocio.es, unos 10–15 € al año) va a tu nombre y lo pagas tú directamente, para que siempre sea tuyo.</p>
+    <p class="note" style="margin-top:14px"><b>Todas incluyen:</b> diseño propio para tu negocio (no es una plantilla) con efectos 3D y animaciones, la web publicada en internet, alojamiento gratis, 3 rondas de cambios en la maqueta y el primer mes de cambios gratis con la web ya publicada. El dominio propio (tunegocio.es, unos 10–15 € al año) es opcional, va a tu nombre y lo pagas tú directamente, para que siempre sea tuyo.</p>
+    <h3 style="margin:26px 0 10px">Después de la entrega</h3>
+    <div class="grid">
+      <div class="card"><h3>Sin cuota</h3><div class="price">0 €/mes</div><ul><li>La web es tuya y sigue publicada</li><li>Sin permanencia ni pagos obligatorios</li></ul></div>
+      <div class="card"><h3>Mantenimiento (opcional)</h3><div class="price">15 €/mes</div><ul><li>Cambios pequeños incluidos: textos, fotos, precios, horarios</li><li>Revisión mensual y copia de seguridad</li><li>Lo cancelas cuando quieras</li></ul></div>
+      <div class="card"><h3>Cambio suelto</h3><div class="price">20 €</div><ul><li>Para quien no quiere cuota</li><li>Me lo pides por correo y lo tienes en el día</li></ul></div>
+    </div>
   </section>
 
   <section id="como">
@@ -41,8 +47,8 @@
     <ol class="steps">
       <li><b>Me cuentas qué necesitas</b> por WhatsApp o correo (5 minutos).</li>
       <li><b>Te enseño una maqueta gratis</b> en 48 horas. Si no te gusta, no pagas nada.</li>
-      <li><b>Pagas el 50 % para empezar</b> con tarjeta, en una página segura de Stripe.</li>
-      <li><b>La tienes lista en 5–10 días</b>, con 2 rondas de cambios. Pagas el otro 50 % al terminar.</li>
+      <li><b>Pagas el 50 % para empezar</b> con tarjeta, en una página segura de Stripe, y <b>tu web se publica en su dirección definitiva en unos minutos</b>.</li>
+      <li><b>La revisas y me pides cambios</b> contestando al correo (textos, fotos, colores…); el primer mes, gratis. Pagas el otro 50 % cuando la tengas como quieres.</li>
     </ol>
     <p class="note">Trabajo con herramientas de inteligencia artificial (Claude Code) para hacerlo más rápido y más barato. Todo lo reviso y lo pruebo yo antes de entregarlo.</p>
   </section>
@@ -64,12 +70,15 @@
       <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
       <label>Nombre del negocio<input name="negocio" required></label>
       <label>Pueblo o ciudad<input name="pueblo" required placeholder="Ej.: Navalcarnero"></label>
-      <label>Tipo de negocio<input name="tipo" placeholder="Ej.: peluquería, fontanero, bar"></label>
+      <label>Tipo de negocio<input name="tipo" list="tipos" placeholder="Ej.: peluquería, fontanero, bar"><datalist id="tipos"><option>Peluquería</option><option>Barbería</option><option>Centro de estética</option><option>Fisioterapia</option><option>Clínica dental</option><option>Restaurante</option><option>Bar o cafetería</option><option>Tienda</option><option>Fontanero</option><option>Electricista</option><option>Reformas</option><option>Taller mecánico</option><option>Academia</option><option>Gimnasio</option><option>Casa rural</option></datalist></label>
       <label>Correo<input type="email" name="email" required autocomplete="email"></label>
       <label>Teléfono (opcional)<input type="tel" name="telefono" autocomplete="tel"></label>
-      <label class="full">¿Qué te gustaría? (opcional)<textarea name="mensaje" rows="3" placeholder="Ej.: que mis clientes puedan pedir cita online"></textarea></label>
+      <fieldset class="full quiere"><legend>¿Qué quieres que haga tu web? (marca lo que quieras)</legend><label class="check"><input type="checkbox" name="quiere" value="Que me encuentren en Google"> Que me encuentren en Google</label><label class="check"><input type="checkbox" name="quiere" value="Citas o reservas online"> Citas o reservas online</label><label class="check"><input type="checkbox" name="quiere" value="Carta o precios"> Carta o lista de precios</label><label class="check"><input type="checkbox" name="quiere" value="Botón de WhatsApp"> Botón de WhatsApp</label><label class="check"><input type="checkbox" name="quiere" value="Galería de trabajos"> Galería de fotos o trabajos</label><label class="check"><input type="checkbox" name="quiere" value="Vender online"> Vender online</label></fieldset>
+      <label class="full">Tu Instagram, ficha de Google o web actual (opcional)<input name="enlace" placeholder="Ej.: instagram.com/tunegocio"></label>
+      <label class="full">¿Algo más? (opcional)<textarea name="mensaje" rows="3" placeholder="Ej.: que mis clientes puedan pedir cita online"></textarea></label>
       <label class="full check"><input type="checkbox" required> He leído la <a href="privacidad.html">política de privacidad</a> y acepto que use estos datos para prepararte la maqueta y contestarte.</label>
-      <button class="btn full" type="submit">Quiero mi maqueta</button>
+      <button class="btn full" type="submit">Quiero mi maqueta gratis</button>
+      <p class="full small"><b>En unos minutos</b> te llega a tu correo la maqueta de tu web y el precio. ¿Quieres cambiar algo? Contesta a ese correo y te la devolvemos cambiada.</p>
       <p class="full small">La maqueta y la primera respuesta las prepara mi asistente automático; yo reviso cada conversación.</p>
     </form>
   </section>
